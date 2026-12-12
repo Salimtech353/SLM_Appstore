@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.19",
+  "versionCode": 27,
+  "versionName": "1.0.20",
   "apkUrl": "https://github.com/Salimtech353/SLM_Appstore/raw/refs/heads/main/Prayer-release.apk",
-  "releaseNotes": "**Full Changelog**: https://github.com/Salimbd71/Prayer_AI/compare/v1.0.18...v1.0.19",
+  "releaseNotes": "**Full Changelog**: https://github.com/Salimbd71/Prayer_AI/compare/v1.0.19...v1.0.20",
   "forceUpdate": false,
-  "tagName": "v1.0.19",
-  "updatedAt": "2026-12-10T05:51:37Z"
+  "tagName": "v1.0.20",
+  "updatedAt": "2026-12-12T13:25:00Z"
 }
