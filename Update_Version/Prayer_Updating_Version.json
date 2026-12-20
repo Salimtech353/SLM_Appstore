@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.30",
+  "versionCode": 38,
+  "versionName": "1.0.31",
   "apkUrl": "https://github.com/Salimtech353/SLM_Appstore/raw/refs/heads/main/Prayer-release.apk",
-  "releaseNotes": "New features, performance improvements, and bug fixes for Prayer v1.0.30.",
+  "releaseNotes": "New features, performance improvements, and bug fixes for Prayer v1.0.31.",
   "forceUpdate": false,
-  "tagName": "v1.0.30",
-  "updatedAt": "2026-12-20T11:55:46Z"
+  "tagName": "v1.0.31",
+  "updatedAt": "2026-12-20T16:16:28Z"
 }
