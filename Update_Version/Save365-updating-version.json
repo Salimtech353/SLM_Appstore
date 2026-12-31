@@ -1,14 +1,14 @@
 {
   "app_name": "Save365",
   "package_name": "com.aistudio.save365.kxmzqr",
-  "version_code": 7,
-  "version_name": "1.0.7",
-  "release_tag": "v1.0.7",
+  "version_code": 8,
+  "version_name": "1.0.8",
+  "release_tag": "v1.0.8",
   "apk_name": "Save365-release.apk",
   "apk_url": "https://raw.githubusercontent.com/Salimtech353/SLM_Appstore/main/Save365-release.apk",
-  "sha256": "cd54d905a3f939a8b2bdce7bab5c701edef081e44fe5109698d33670202b0016",
+  "sha256": "84864c32f9d5f9127c3d1a8a6ac41a9310c51cd35d4f51fd76f61c0e988292dc",
   "file_size_bytes": 20615808,
   "force_update": false,
-  "release_notes": "Save365 release v1.0.7 (build #7)",
-  "updated_at": "2026-12-31T02:14:51Z"
+  "release_notes": "Save365 release v1.0.8 (build #8)",
+  "updated_at": "2026-12-31T02:22:03Z"
 }
